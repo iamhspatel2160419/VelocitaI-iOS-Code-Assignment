@@ -30,5 +30,3 @@ Added unit tests for:
 
 - Login validation with valid and invalid credentials.
 - User retrieval success and failure scenarios.
-
-Tests use mock objects, so no real API calls are required.
